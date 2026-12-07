@@ -6,7 +6,7 @@ You are taking over `index.html`, a one-page presentation site for **Open Sign**
 - A Cape Town studio that builds **websites, booking/ordering systems and social media** for small businesses with a weak online presence: guesthouses & B&Bs, restaurants & bars, equipment & party hire, trades & services, shops & studios, funeral homes.
 - Offer: **free mockup first** (client sees their own site before paying), **live in 7 days** after approval once photos and prices are in, **client owns domain and site**, **one contact on WhatsApp**.
 - Packages (fixed, same for every trade): Website R 8,500 once · Website + bookings or orders R 15,000 once · Online presence R 3,500 per month. Half on approval, half at go-live.
-- Portfolio (client work; all live): capeaura.co.za, vistablu.co.za, seaviu.co.za (three Camps Bay guesthouses), artessy.co.za (furniture studio), Expandable Homes SA (modular homes, link to be added).
+- Portfolio (client work; all live): capeaura.co.za, vistablu.co.za, seaviu.co.za (three Camps Bay guesthouses), artessy.co.za (furniture studio), Expandable Homes SA (modular homes), nomadi.co.za (event hire: domes, lanterns, furniture).
 
 ## Brand
 - Name: **Open Sign**. Concept: the neon "OPEN" sign in a shop window. Online, that sign is a website people can find, trust and book on at any hour. Tagline on the page: "Put the open sign up online."
